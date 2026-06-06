@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Panel JSON | Aurea Joyas</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="admin-main">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="brand__mark">◇</span><span>Aurea Joyas</span></a>
+      <section class="admin-card" aria-labelledby="admin-title">
+        <p class="eyebrow">Panel administrador basado en JSON</p>
+        <h1 id="admin-title">Editor de catálogo</h1>
+        <p>Este panel estático carga <code>data/products.json</code>, permite editarlo y descargar una versión actualizada. En hosting sin backend, sube el archivo descargado para publicar cambios.</p>
+        <textarea id="json-editor" spellcheck="false" aria-label="Editor JSON de productos"></textarea>
+        <div class="admin-actions">
+          <button class="btn btn--primary" type="button" id="format-json">Formatear JSON</button>
+          <button class="btn btn--outline" type="button" id="download-json">Descargar products.json</button>
+          <a class="btn btn--outline" href="data/site-config.json" download>Descargar configuración</a>
+          <a class="btn btn--primary" href="index.html">Volver a la tienda</a>
+        </div>
+        <p class="form-status" id="admin-status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const editor = document.querySelector('#json-editor');
+    const status = document.querySelector('#admin-status');
+
+    async function loadProducts() {
+      try {
+        const response = await fetch('data/products.json', { cache: 'no-cache' });
+        const products = await response.json();
+        editor.value = JSON.stringify(products, null, 2);
+        status.textContent = 'Catálogo cargado correctamente.';
+      } catch (error) {
+        status.textContent = 'No se pudo cargar el JSON. Pega el contenido manualmente.';
+      }
+    }
+
+    function parseEditor() {
+      const data = JSON.parse(editor.value);
+      if (!Array.isArray(data)) throw new Error('El catálogo debe ser un arreglo de productos.');
+      data.forEach((product, index) => {
+        ['id', 'name', 'category', 'price', 'image'].forEach((field) => {
+          if (!product[field]) throw new Error(`Producto ${index + 1}: falta ${field}.`);
+        });
+      });
+      return data;
+    }
+
+    document.querySelector('#format-json').addEventListener('click', () => {
+      try {
+        editor.value = JSON.stringify(parseEditor(), null, 2);
+        status.textContent = 'JSON válido y formateado.';
+      } catch (error) {
+        status.textContent = error.message;
+      }
+    });
+
+    document.querySelector('#download-json').addEventListener('click', () => {
+      try {
+        const formatted = JSON.stringify(parseEditor(), null, 2);
+        const blob = new Blob([formatted], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'products.json';
+        link.click();
+        URL.revokeObjectURL(url);
+        status.textContent = 'Archivo products.json generado.';
+      } catch (error) {
+        status.textContent = error.message;
+      }
+    });
+
+    loadProducts();
+  </script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Cadena Aura Dorada",
+    "category": "Cadenas",
+    "price": "$45",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80",
+    "featured": true,
+    "tags": "dorado minimalista baño oro",
+    "description": "Cadena delicada con brillo dorado para elevar looks diarios y eventos especiales.",
+    "sku": "AUR-CAD-001"
+  },
+  {
+    "id": 2,
+    "name": "Collar Perla Luna",
+    "category": "Collares",
+    "price": "$58",
+    "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=600&q=80",
+    "featured": true,
+    "tags": "perlas elegante regalo",
+    "description": "Collar con acabado nacarado y silueta clásica para ocasiones memorables.",
+    "sku": "AUR-COL-002"
+  },
+  {
+    "id": 3,
+    "name": "Pulsera Riviera Silver",
+    "category": "Pulseras",
+    "price": "$39",
+    "image": "https://images.unsplash.com/photo-1512163143273-bde0e3cc7407?auto=format&fit=crop&w=600&q=80",
+    "featured": true,
+    "tags": "plateado brillante ajustable",
+    "description": "Pulsera plateada de líneas limpias, ideal para combinar con relojes y anillos.",
+    "sku": "AUR-PUL-003"
+  },
+  {
+    "id": 4,
+    "name": "Aretes Gala Gold",
+    "category": "Aretes",
+    "price": "$34",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80",
+    "featured": true,
+    "tags": "dorado fiesta liviano",
+    "description": "Aretes dorados livianos con presencia premium para eventos y cenas.",
+    "sku": "AUR-ARE-004"
+  },
+  {
+    "id": 5,
+    "name": "Anillo Celeste Zirconia",
+    "category": "Anillos",
+    "price": "$42",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80",
+    "featured": false,
+    "tags": "zirconia plateado brillo",
+    "description": "Anillo con zirconia central y acabado luminoso para regalar o coleccionar.",
+    "sku": "AUR-ANI-005"
+  },
+  {
+    "id": 6,
+    "name": "Set Esplendor Noche",
+    "category": "Sets",
+    "price": "$89",
+    "image": "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=600&q=80",
+    "featured": false,
+    "tags": "set premium regalo",
+    "description": "Set coordinado para una imagen sofisticada en celebraciones nocturnas.",
+    "sku": "AUR-SET-006"
+  },
+  {
+    "id": 7,
+    "name": "Cadena Figaro Deluxe",
+    "category": "Cadenas",
+    "price": "$49",
+    "image": "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=600&q=80",
+    "featured": true,
+    "tags": "figaro dorado unisex",
+    "description": "Cadena estilo Figaro con personalidad moderna y acabado dorado intenso.",
+    "sku": "AUR-CAD-007"
+  },
+  {
+    "id": 8,
+    "name": "Collar Corazón Noble",
+    "category": "Collares",
+    "price": "$52",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=600&q=80",
+    "featured": false,
+    "tags": "corazon romantico dorado",
+    "description": "Collar romántico con dije de corazón para regalos significativos.",
+    "sku": "AUR-COL-008"
+  },
+  {
+    "id": 9,
+    "name": "Pulsera Tennis Classic",
+    "category": "Pulseras",
+    "price": "$64",
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80",
+    "featured": true,
+    "tags": "tennis lujo zirconia",
+    "description": "Pulsera tennis con destellos continuos para una elegancia atemporal.",
+    "sku": "AUR-PUL-009"
+  },
+  {
+    "id": 10,
+    "name": "Aretes Perla Imperial",
+    "category": "Aretes",
+    "price": "$37",
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=600&q=80",
+    "featured": false,
+    "tags": "perla clasico novia",
+    "description": "Aretes de perla clásica para novias, oficina y ocasiones elegantes.",
+    "sku": "AUR-ARE-010"
+  },
+  {
+    "id": 11,
+    "name": "Anillo Trío Dorado",
+    "category": "Anillos",
+    "price": "$46",
+    "image": "https://images.unsplash.com/photo-1588672437978-0a27e5d5bb1d?auto=format&fit=crop&w=600&q=80",
+    "featured": false,
+    "tags": "dorado trio apilable",
+    "description": "Anillo apilable de tres líneas con acabado dorado sofisticado.",
+    "sku": "AUR-ANI-011"
+  },
+  {
+    "id": 12,
+    "name": "Set Brillo Eterno",
+    "category": "Sets",
+    "price": "$96",
+    "image": "https://images.unsplash.com/photo-1582009634786-3f1164439f45?auto=format&fit=crop&w=600&q=80",
+    "featured": true,
+    "tags": "set dorado plateado premium",
+    "description": "Set premium de piezas combinables en tonos dorado y plateado.",
+    "sku": "AUR-SET-012"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "brandName": "Aurea Joyas",
+  "whatsappNumber": "1234567890",
+  "email": "hola@aureajoyas.com",
+  "instagramUrl": "https://instagram.com/aureajoyas",
+  "facebookUrl": "https://facebook.com/aureajoyas",
+  "address": "Miami, FL, Estados Unidos",
+  "mapsEmbedUrl": "https://www.google.com/maps?q=Miami%2C%20FL%2C%20Estados%20Unidos&output=embed",
+  "emailjs": {
+    "publicKey": "YOUR_EMAILJS_PUBLIC_KEY",
+    "serviceId": "YOUR_EMAILJS_SERVICE_ID",
+    "templateId": "YOUR_EMAILJS_TEMPLATE_ID"
+  },
+  "analytics": {
+    "googleAnalyticsId": "G-XXXXXXXXXX",
+    "facebookPixelId": "000000000000000"
+  }
+}
